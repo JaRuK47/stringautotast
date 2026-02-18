@@ -1,16 +1,11 @@
-﻿namespace ConsoleApp1string
+﻿using System.Collections.Generic;
+
+namespace ConsoleApp1string
 {
-    internal class Program
+    public class Logic
     {
-        static void Main(string[] args)
+        public static List<string> Result(HashSet<char> simvolF, HashSet<char> simvolS, string first, string second)
         {
-
-            string first, second;
-            var simvolF = new HashSet<char>();
-            var simvolS = new HashSet<char>();
-            first = Console.ReadLine().ToLower();
-            second = Console.ReadLine().ToLower();
-
             for (int i = 0; i < first.Length; i++)
             {
                 simvolF.Add(first[i]);
@@ -19,20 +14,38 @@
             {
                 simvolS.Add(second[i]);
             }
-            char[] array = simvolF.ToArray();
-            for (int i = 0; i < simvolF.Count; i++)
+
+            List<string> results = new List<string>();
+
+            foreach (char c in simvolF)
             {
-                var lenOld = simvolS.Count;
-                simvolS.Add(array[i]);
-                if (lenOld == simvolS.Count)
+                if (simvolS.Contains(c))
                 {
-                    Console.WriteLine("Да");
+                    results.Add("да");
                 }
                 else
                 {
-                    Console.WriteLine("Нет");
+                    results.Add("нет");
                 }
             }
+            return results;
+        }
+    }
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+
+            string first, second;
+            var simvolF = new HashSet<char>();
+            var simvolS = new HashSet<char>();
+
+            first = Console.ReadLine().ToLower();
+            second = Console.ReadLine().ToLower();
+
+            List<string>  results = Logic.Result(simvolF, simvolS, first, second);
+
+            Console.WriteLine(string.Join(" ", results));
         }
     }
 }

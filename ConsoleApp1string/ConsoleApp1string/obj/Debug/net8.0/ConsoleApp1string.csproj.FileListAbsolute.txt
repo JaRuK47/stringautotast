@@ -12,3 +12,4 @@ C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\Con
 C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.pdb
 C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.genruntimeconfig.cache
 C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ref\ConsoleApp1string.dll
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.sourcelink.json
