@@ -1,0 +1,14 @@
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\bin\Debug\net8.0\ConsoleApp1string.exe
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\bin\Debug\net8.0\ConsoleApp1string.deps.json
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\bin\Debug\net8.0\ConsoleApp1string.runtimeconfig.json
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\bin\Debug\net8.0\ConsoleApp1string.dll
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\bin\Debug\net8.0\ConsoleApp1string.pdb
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.AssemblyInfoInputs.cache
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.AssemblyInfo.cs
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.csproj.CoreCompileInputs.cache
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.dll
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\refint\ConsoleApp1string.dll
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.pdb
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ConsoleApp1string.genruntimeconfig.cache
+C:\Users\anuch\OneDrive\Документы\vs\consolstring\ConsoleApp1string\ConsoleApp1string\obj\Debug\net8.0\ref\ConsoleApp1string.dll
