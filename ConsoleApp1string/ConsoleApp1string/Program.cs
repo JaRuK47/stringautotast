@@ -4,8 +4,11 @@ namespace ConsoleApp1string
 {
     public class Logic
     {
-        public static List<string> Result(HashSet<char> simvolF, HashSet<char> simvolS, string first, string second)
+        public static List<string> Result(string first, string second)
         {
+            var simvolF = new HashSet<char>();
+            var simvolS = new HashSet<char>();
+
             for (int i = 0; i < first.Length; i++)
             {
                 simvolF.Add(first[i]);
@@ -37,13 +40,11 @@ namespace ConsoleApp1string
         {
 
             string first, second;
-            var simvolF = new HashSet<char>();
-            var simvolS = new HashSet<char>();
 
             first = Console.ReadLine().ToLower();
             second = Console.ReadLine().ToLower();
 
-            List<string>  results = Logic.Result(simvolF, simvolS, first, second);
+            List<string>  results = Logic.Result(first, second);
 
             Console.WriteLine(string.Join(" ", results));
         }
